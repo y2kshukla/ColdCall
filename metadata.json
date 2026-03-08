@@ -1,0 +1,5 @@
+{
+  "name": "ColdCall Pro",
+  "description": "A professional business cold calling manager with Google Sheets-style interface, category management, and persistent IndexedDB storage.",
+  "requestFramePermissions": []
+}
